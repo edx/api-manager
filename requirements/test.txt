@@ -6,7 +6,7 @@
 #
 annotated-types==0.8.0
     # via pydantic
-astroid==4.3.4
+astroid==4.4.0
     # via pylint
 attrs==26.1.0
     # via
@@ -19,11 +19,11 @@ boto==2.49.0
     # via
     #   -r requirements/base.txt
     #   google-compute-engine
-boto3==1.44.11
+boto3==1.44.17
     # via
     #   -r requirements/base.txt
     #   moto
-botocore==1.44.11
+botocore==1.44.17
     # via
     #   -r requirements/base.txt
     #   aws-xray-sdk
@@ -38,7 +38,7 @@ cfn-lint==1.61.0
     # via moto
 charset-normalizer==3.5.3
     # via requests
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   joserfc
     #   moto
@@ -114,7 +114,7 @@ pathable==0.6.0
     # via jsonschema-path
 pep8==1.7.1
     # via -r requirements/test.in
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via pylint
 pluggy==1.7.0
     # via pytest
@@ -137,7 +137,7 @@ pydantic-settings==2.16.3
     #   openapi-spec-validator
 pygments==2.21.0
     # via pytest
-pylint==4.1.4
+pylint==4.1.5
     # via -r requirements/test.in
 pyparsing==3.3.3
     # via moto
@@ -164,7 +164,7 @@ referencing==0.37.0
     #   jsonschema-path
     #   jsonschema-specifications
     #   openapi-schema-validator
-regex==2026.11.23
+regex==2026.11.30
     # via cfn-lint
 requests==2.34.2
     # via
@@ -215,7 +215,7 @@ werkzeug==3.1.9
     # via moto
 wrapt==2.5.2
     # via aws-xray-sdk
-xmltodict==1.0.4
+xmltodict==1.0.5
     # via moto
 
 # The following packages are considered to be unsafe in a requirements file:
