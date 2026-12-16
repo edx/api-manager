@@ -6,9 +6,9 @@
 #
 boto==2.49.0
     # via google-compute-engine
-boto3==1.44.11
+boto3==1.45.1
     # via -r requirements/base.in
-botocore==1.44.11
+botocore==1.45.1
     # via
     #   -r requirements/base.in
     #   boto3
@@ -26,15 +26,15 @@ jmespath==1.1.0
     #   botocore
 markupsafe==3.0.4
     # via jinja2
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via botocore
-s3transfer==0.19.3
+s3transfer==0.19.4
     # via boto3
 six==1.17.0
-    # via
-    #   -r requirements/base.in
-    #   python-dateutil
-urllib3==2.8.0
+    # via -r requirements/base.in
+tzdata==2026.6
+    # via python-dateutil
+urllib3==2.8.1
     # via botocore
 
 # The following packages are considered to be unsafe in a requirements file:
